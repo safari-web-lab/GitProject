@@ -12,3 +12,4 @@ This is my first Git and GitHub practice project.
 - HTML
 - Git
 - GitHub
+This is a Source Control practice.
